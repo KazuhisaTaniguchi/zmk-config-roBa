@@ -7,6 +7,10 @@
 
 
 #include <dt-bindings/zmk/pointing.h>
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+
+// エンコーダー1段あたりのスクロール量。16ms×この値/1000 = 1段で送る量（125で約2行）
+#define ENC_SCRL_VAL 125
 
 
 
@@ -83,17 +87,34 @@
             tapping-term-ms = <200>;
         };
 
+        // エンコーダー専用スクロール。&msc は押して16ms後に初めて送るので、
+        // 既定のtap-ms(5ms)では何も送られない。tap-msを30msにして1段で1回送る。
+        enc_msc: enc_msc {
+            compatible = "zmk,behavior-input-two-axis";
+            #binding-cells = <1>;
+            x-input-code = <INPUT_REL_HWHEEL>;
+            y-input-code = <INPUT_REL_WHEEL>;
+            time-to-max-speed-ms = <0>;
+            acceleration-exponent = <0>;
+        };
         enc_scroll: enc_scroll {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;   // 時計回り, 反時計回り
+            tap-ms = <30>;
+            bindings = <&enc_msc MOVE_Y(-ENC_SCRL_VAL)>, <&enc_msc MOVE_Y(ENC_SCRL_VAL)>;   // 時計回り=下, 反時計回り=上
         };
         enc_hscroll: enc_hscroll {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
+            tap-ms = <30>;
+            bindings = <&enc_msc MOVE_X(ENC_SCRL_VAL)>, <&enc_msc MOVE_X(-ENC_SCRL_VAL)>;
         };
 
+    };
+
+    enc_msc_input_listener: enc_msc_input_listener {
+        compatible = "zmk,input-listener";
+        device = <&enc_msc>;
     };
 
     keymap {
