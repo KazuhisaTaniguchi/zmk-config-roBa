@@ -32,22 +32,12 @@
 
         Esc {
             bindings = <&kp ESC>;
+            key-positions = <0 2>;
+        };
+
+        tab {
+            bindings = <&kp TAB>;
             key-positions = <0 1>;
-        };
-
-        equal {
-            bindings = <&kp EQUAL>;
-            key-positions = <34 8>;
-        };
-
-        minus {
-            bindings = <&kp MINUS>;
-            key-positions = <34 9>;
-        };
-
-        coron {
-            bindings = <&kp COLON>;
-            key-positions = <34 33>;
         };
     };
 
@@ -77,9 +67,9 @@
         default_layer {
             bindings = <
 &kp Q               &kp W         &kp E         &kp R                   &kp T                                              &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&mt LEFT_CONTROL A  &kp S         &kp D         &kp F                   &kp G        &kp LS(LG(S))      &kp TAB            &kp H        &kp J  &kp K      &kp L    &kp BACKSPACE
-&kp Z               &kp X         &kp C         &kp V                   &kp B        &none              &kp RIGHT_COMMAND  &kp N        &kp M  &kp COMMA  &kp DOT  &kp SEMI
-&kp LSHIFT          &kp LEFT_WIN  &kp LEFT_ALT  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &none              &lt 3 LANG2        &lt 1 ENTER                             &kp SLASH
+&mt LEFT_CONTROL A  &kp S         &kp D         &kp F                   &kp G        &kp LS(LG(S))      &kp TAB            &mt GLOBE H  &kp J  &kp K      &kp L    &kp BACKSPACE
+&kp Z               &kp X         &kp C         &kp V                   &kp B        &kp A              &kp RIGHT_COMMAND  &kp N        &kp M  &kp COMMA  &kp DOT  &kp EQUAL
+&kp LSHIFT          &kp LEFT_WIN  &kp LEFT_ALT  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &kp A              &lt 3 LANGUAGE_4   &lt 1 ENTER                             &kp SLASH
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
