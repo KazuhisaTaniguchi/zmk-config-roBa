@@ -19,8 +19,8 @@
 };
 
 &trackball {
-    automouse-layer = <4>;
-    scroll-layers = <5>;
+    automouse-layer = <5>;   // MOUSE レイヤーの番号（keymap内の順番 0始まり）
+    scroll-layers = <4>;     // SCROLL レイヤーの番号
 
     // arrows {
     //     layers = <3>;
