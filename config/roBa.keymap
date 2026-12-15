@@ -85,7 +85,7 @@
 &kp Q               &kp W         &kp E             &kp R                   &kp T                                          &kp Y        &kp U  &lt 5 I    &kp O    &kp P
 &mt LEFT_CONTROL A  &kp S         &lt 4 D           &kp F                   &kp G        &kp LS(LG(S))      &kp TAB        &mt GLOBE H  &kp J  &lt 4 K    &kp L    &kp MINUS
 &kp Z               &kp X         &kp C             &kp V                   &lt 3 B      &trans             &kp LANG1      &kp N        &kp M  &kp COMMA  &kp DOT  &mt RSHIFT SLASH
-&kp LSHIFT          &kp LEFT_ALT  &kp LEFT_COMMAND  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &trans             &kp BACKSPACE  &lt 1 ENTER                             &kp LANG1
+&kp LSHIFT          &kp LEFT_ALT  &kp LEFT_COMMAND  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &trans             &kp BACKSPACE  &lt 1 ENTER                             &kp RIGHT_GUI
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
