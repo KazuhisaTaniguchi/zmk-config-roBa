@@ -6,6 +6,7 @@
 &mt {
     flavor = "balanced";
     quick-tap-ms = <0>;
+    tapping-term-ms = <400>;
 };
 
 &trackball {
@@ -29,29 +30,24 @@
     combos {
         compatible = "zmk,combos";
 
-        tab {
-            bindings = <&kp TAB>;
-            key-positions = <11 12>;
+        Esc {
+            bindings = <&kp ESC>;
+            key-positions = <0 1>;
         };
 
-        shift_tab {
-            bindings = <&kp LS(TAB)>;
-            key-positions = <12 13>;
-        };
-
-        muhennkann {
-            bindings = <&to_layer_0 INT_MUHENKAN>;
-            key-positions = <11 10>;
-        };
-
-        double_quotation {
-            bindings = <&kp DOUBLE_QUOTES>;
-            key-positions = <20 21>;
-        };
-
-        eq {
+        equal {
             bindings = <&kp EQUAL>;
-            key-positions = <24 25>;
+            key-positions = <34 8>;
+        };
+
+        minus {
+            bindings = <&kp MINUS>;
+            key-positions = <34 9>;
+        };
+
+        coron {
+            bindings = <&kp COLON>;
+            key-positions = <34 33>;
         };
     };
 
@@ -71,7 +67,7 @@
             bindings = <&mo>, <&to_layer_0>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <400>;
         };
     };
 
@@ -80,16 +76,16 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R                        &kp T                                               &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A             &kp S         &kp D         &kp F                        &kp G        &kp LS(LG(S))           &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SQT
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V                        &kp B        &kp A                   &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt_to_layer_0 6 INT_HENKAN  &lt 2 SPACE  &lt_to_layer_0 3 A      &kp BACKSPACE  &lt 1 ENTER                             &kp DEL
+&kp Q               &kp W         &kp E         &kp R                   &kp T                                              &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&mt LEFT_CONTROL A  &kp S         &kp D         &kp F                   &kp G        &kp LS(LG(S))      &kp TAB            &kp H        &kp J  &kp K      &kp L    &kp BACKSPACE
+&kp Z               &kp X         &kp C         &kp V                   &kp B        &none              &kp RIGHT_COMMAND  &kp N        &kp M  &kp COMMA  &kp DOT  &kp SEMI
+&kp LSHIFT          &kp LEFT_WIN  &kp LEFT_ALT  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &none              &lt 3 LANG2        &lt 1 ENTER                             &kp SLASH
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
         };
 
-        FUNCTION {
+        NUMBER {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                       &kp F1  &kp F2  &kp F3  &kp F4  &kp F5
 &trans  &trans  &trans  &trans  &trans  &trans      &kp F13  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10
