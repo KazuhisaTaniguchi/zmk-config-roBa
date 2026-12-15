@@ -107,7 +107,7 @@
 &kp LSHIFT          &kp LEFT_ALT  &kp LEFT_COMMAND  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &none              &kp BACKSPACE    &lt 1 ENTER                             &kp RIGHT_GUI
             >;
 
-            sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
+            sensor-bindings = <&enc_scroll>;
         };
 
         SYMBOLS {
@@ -126,6 +126,7 @@
 &kp ESC  &kp F1  &kp F2  &kp F3  &kp F12  &kp F13      &kp EQUAL  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD
 &trans   &trans  &trans  &trans  &trans   &trans       &trans     &trans                                                  &trans
             >;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
 
         ARROW {
@@ -136,7 +137,7 @@
 &trans          &trans                  &trans          &trans                   &trans         &trans      &trans  &trans                                                    &trans
             >;
 
-            sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
+            sensor-bindings = <&inc_dec_kp LC(TAB) LC(LS(TAB))>;
         };
 
         MOUSE {
@@ -155,6 +156,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
+            sensor-bindings = <&enc_hscroll>;
         };
 
         layer_6 {
