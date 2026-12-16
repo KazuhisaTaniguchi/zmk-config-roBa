@@ -47,6 +47,16 @@
             bindings = <&kp TAB>;
             key-positions = <0 1>;
         };
+
+        lang2 {
+            bindings = <&kp LANG2>;
+            key-positions = <10 11>;
+        };
+
+        lang1 {
+            bindings = <&kp LANG1>;
+            key-positions = <21 20>;
+        };
     };
 
     macros {
@@ -127,10 +137,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E             &kp R                   &kp T                                    &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A             &kp S         &kp D             &kp F                   &kp G        &none      &kp TAB          &kp H        &kp J  &kp K      &kp L    &kp MINUS
-&mt LSHFT Z       &kp X         &kp C             &kp V                   &lt 3 B      &none      &mt GLOBE LANG1  &lt 3 N      &kp M  &kp COMMA  &kp DOT  &kp RSHIFT
-&kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt_to_layer_0 6 LANG2  &lt 2 SPACE  &none      &kp BACKSPACE    &lt 1 ENTER                             &kp SLASH
+&kp Q       &kp W             &kp E         &kp R             &kp T                                  &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&kp A       &kp S             &kp D         &kp F             &lt 6 G      &none      &kp TAB        &kp H        &kp J  &kp K      &kp L    &kp MINUS
+&kp Z       &kp X             &kp C         &kp V             &lt 3 B      &none      &kp GLOBE      &lt 3 N      &kp M  &kp COMMA  &kp DOT  &kp SLASH
+&kp LSHIFT  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt 2 SPACE  &none      &kp BACKSPACE  &lt 1 ENTER                             &kp RSHIFT
             >;
 
             sensor-bindings = <&enc_scroll>;
@@ -171,10 +181,10 @@
 
         MOUSE {
             bindings = <
-&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T                                     &to_layer_0 Y      &to_layer_0 U  &lt_to_layer_0 5 I      &to_layer_0 O       &to_layer_0 P
-&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &trans      &to_layer_0 TAB        &to_layer_0 H      &mkp MB1       &to_layer_0 K      &mkp MB2            &lt_to_layer_0 5 MINUS
-&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &trans      &to_layer_0 GLOBE      &to_layer_0 N      &to_layer_0 M  &to_layer_0 COMMA  &to_layer_0 PERIOD  &kp RSHFT
-&trans         &trans         &trans         &trans         &trans         &trans      &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                        &to_layer_0 SLASH
+&to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R  &to_layer_0 T                                     &to_layer_0 Y      &to_layer_0 U  &lt_to_layer_0 5 I  &to_layer_0 O       &to_layer_0 P
+&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F  &to_layer_0 G  &trans      &to_layer_0 TAB        &to_layer_0 H      &mkp MB1       &to_layer_0 K       &mkp MB2            &lt_to_layer_0 5 MINUS
+&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &trans      &to_layer_0 GLOBE      &to_layer_0 N      &to_layer_0 M  &to_layer_0 COMMA   &to_layer_0 PERIOD  &kp RSHFT
+&trans         &trans         &trans         &trans         &trans         &trans      &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                         &to_layer_0 SLASH
             >;
         };
 
