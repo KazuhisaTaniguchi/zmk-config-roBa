@@ -38,24 +38,14 @@
     combos {
         compatible = "zmk,combos";
 
-        Esc {
-            bindings = <&kp ESC>;
-            key-positions = <0 2>;
-        };
-
         tab {
             bindings = <&kp TAB>;
             key-positions = <0 1>;
         };
 
-        lang2 {
-            bindings = <&kp LANG2>;
-            key-positions = <10 11>;
-        };
-
-        lang1 {
-            bindings = <&kp LANG1>;
-            key-positions = <21 20>;
+        esc {
+            bindings = <&kp ESC>;
+            key-positions = <0 2>;
         };
     };
 
@@ -137,10 +127,10 @@
 
         default_layer {
             bindings = <
-&kp Q       &kp W             &kp E         &kp R             &kp T                                  &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A       &kp S             &kp D         &kp F             &lt 6 G      &none      &kp TAB        &kp H        &kp J  &kp K      &kp L    &kp MINUS
-&kp Z       &kp X             &kp C         &kp V             &lt 3 B      &none      &kp GLOBE      &lt 3 N      &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LSHIFT  &kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt 2 SPACE  &none      &kp BACKSPACE  &lt 1 ENTER                             &kp RSHIFT
+&kp Q               &kp W      &kp E         &kp R             &kp T                                  &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&mt LEFT_CONTROL A  &kp S      &kp D         &kp F             &lt 6 G      &none      &kp TAB        &kp H        &kp J  &kp K      &kp L    &kp MINUS
+&mt LSHFT Z         &kp X      &kp C         &kp V             &lt 3 B      &none      &kp GLOBE      &lt 3 N      &kp M  &kp COMMA  &kp DOT  &kp SLASH
+&kp LANG2           &kp LANG1  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt 2 SPACE  &none      &kp BACKSPACE  &lt 1 ENTER                             &kp RSHFT
             >;
 
             sensor-bindings = <&enc_scroll>;
