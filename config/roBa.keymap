@@ -57,6 +57,31 @@
             bindings = <&kp LEFT_SHIFT>;
             key-positions = <22 23>;
         };
+
+        layer6 {
+            bindings = <&to 6>;
+            key-positions = <0 1 2>;
+        };
+
+        layer3l {
+            bindings = <&to 3>;
+            key-positions = <26 25>;
+        };
+
+        layer3r {
+            bindings = <&to 3>;
+            key-positions = <29 30>;
+        };
+
+        layer2l {
+            bindings = <&to 2>;
+            key-positions = <12 13>;
+        };
+
+        layer2r {
+            bindings = <&to 2>;
+            key-positions = <18 19>;
+        };
     };
 
     macros {
@@ -137,10 +162,10 @@
 
         default_layer {
             bindings = <
-&kp Q      &kp W      &kp E         &kp R             &kp T                                  &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A      &kp S      &kp D         &kp F             &lt 6 G      &none      &kp TAB        &kp H        &kp J  &kp K      &kp L    &kp MINUS
-&kp Z      &kp X      &kp C         &kp V             &lt 3 B      &none      &kp GLOBE      &lt 3 N      &kp M  &kp COMMA  &kp DOT  &kp RIGHT_SHIFT
-&kp LANG2  &kp LANG1  &kp LEFT_ALT  &kp LEFT_COMMAND  &lt 2 SPACE  &none      &kp BACKSPACE  &lt 1 ENTER                             &kp SLASH
+&kp Q      &kp W      &kp E         &kp R             &kp T                                &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&kp A      &kp S      &kp D         &kp F             &kp G      &none      &kp TAB        &kp H        &kp J  &kp K      &kp L    &kp MINUS
+&kp Z      &kp X      &kp C         &kp V             &kp B      &none      &kp GLOBE      &kp N        &kp M  &kp COMMA  &kp DOT  &kp RIGHT_SHIFT
+&kp LANG2  &kp LANG1  &kp LEFT_ALT  &kp LEFT_COMMAND  &kp SPACE  &none      &kp BACKSPACE  &lt 1 ENTER                             &kp SLASH
             >;
 
             sensor-bindings = <&enc_scroll>;
@@ -159,10 +184,10 @@
 
         NUM {
             bindings = <
-&trans   &kp F7  &kp F8  &kp F9  &kp F10                          &kp PLUS      &kp N7        &kp NUMBER_8  &kp NUMBER_9  &kp MINUS
-&trans   &kp F4  &kp F5  &kp F6  &kp F11  &trans       &kp COMMA  &kp ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp SLASH
-&kp ESC  &kp F1  &kp F2  &kp F3  &kp F12  &kp F13      &kp EQUAL  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD
-&trans   &trans  &trans  &trans  &trans   &trans       &trans     &trans                                                  &trans
+&trans   &kp F9  &kp F8  &kp F7  &kp F12                         &kp PLUS      &kp N7        &kp NUMBER_8  &kp NUMBER_9  &kp MINUS
+&trans   &kp F6  &kp F5  &kp F4  &kp F11  &trans      &kp COMMA  &kp ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp SLASH
+&kp ESC  &kp F3  &kp F2  &kp F1  &kp F10  &trans      &kp EQUAL  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp PERIOD
+&trans   &trans  &trans  &trans  &trans   &trans      &trans     &trans                                                  &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -201,10 +226,10 @@
 
         layer_6 {
             bindings = <
-&trans  &trans                &trans                &trans                &trans                           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&trans  &kp RG(LS(NUMBER_3))  &kp RG(LS(NUMBER_4))  &kp RG(LS(NUMBER_5))  &trans  &trans      &trans       &trans        &trans        &trans        &trans        &trans
-&trans  &kp NUMBER_1          &kp NUMBER_2          &kp NUMBER_3          &trans  &trans      &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
-&trans  &trans                &trans                &trans                &trans  &trans      &trans       &trans                                                  &bt BT_CLR_ALL
+&trans  &trans  &trans  &trans  &trans                           &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3  &bt BT_SEL 4
+&trans  &trans  &trans  &trans  &trans  &trans      &trans       &kp LG(LS(N3))  &kp LG(LS(N4))  &kp LG(LS(N5))  &trans        &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &bootloader  &trans          &trans          &trans          &trans        &bt BT_CLR
+&trans  &trans  &trans  &trans  &trans  &trans      &trans       &trans                                                        &bt BT_CLR_ALL
             >;
         };
     };
