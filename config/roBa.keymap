@@ -138,7 +138,7 @@
         default_layer {
             bindings = <
 &kp Q      &kp W                   &kp E               &kp R      &kp T                                  &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A      &kp S                   &kp D               &kp F      &kp G        &none      &kp RIGHT_GUI  &kp H        &kp J  &kp K      &kp L    &kp MINUS
+&kp A      &kp S                   &kp D               &kp F      &kp G        &none      &kp RIGHT_GUI  &kp H        &kp J  &kp K      &kp L    &lt 5 MINUS
 &kp Z      &kp X                   &kp C               &kp V      &kp B        &none      &kp GLOBE      &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
 &kp LSHFT  &mt LEFT_CONTROL LANG2  &mt LEFT_ALT LANG1  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE  &lt 1 ENTER                             &kp RSHIFT
             >;
@@ -182,9 +182,9 @@
         MOUSE {
             bindings = <
 &to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R      &to_layer_0 T                                         &to_layer_0 Y      &to_layer_0 U  &lt_to_layer_0 5 I  &to_layer_0 O       &to_layer_0 P
-&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F      &to_layer_0 G      &trans      &to_layer_0 TAB        &to_layer_0 H      &mkp MB1       &to_layer_0 K       &mkp MB2            &lt_to_layer_0 5 MINUS
-&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V      &to_layer_0 B      &trans      &to_layer_0 GLOBE      &to_layer_0 N      &to_layer_0 M  &to_layer_0 COMMA   &to_layer_0 PERIOD  &kp RSHFT
-&trans         &trans         &trans         &to_layer_0 LANG2  &to_layer_0 SPACE  &trans      &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                         &to_layer_0 SLASH
+&to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F      &to_layer_0 G      &trans      &trans                 &to_layer_0 H      &mkp MB1       &to_layer_0 K       &mkp MB2            &lt_to_layer_0 5 MINUS
+&to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V      &to_layer_0 B      &trans      &trans                 &to_layer_0 N      &to_layer_0 M  &to_layer_0 COMMA   &to_layer_0 PERIOD  &to_layer_0 SLASH
+&trans         &trans         &trans         &to_layer_0 LANG2  &to_layer_0 SPACE  &trans      &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                         &trans
             >;
         };
 
