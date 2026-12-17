@@ -18,12 +18,6 @@
     tapping-term-ms = <200>;
 };
 
-// Tab/Space の長押しレイヤー。balanced：押している間に他のキーを押して離したら、200ms前でも長押し扱い
-&lt {
-    flavor = "balanced";
-    tapping-term-ms = <200>;
-};
-
 &trackball {
     automouse-layer = <4>;   // MOUSE レイヤーの番号（keymap内の順番 0始まり）
     scroll-layers = <5>;     // SCROLL レイヤーの番号（MOUSEより大きい番号にすること）
@@ -47,21 +41,25 @@
         esc {
             bindings = <&kp ESC>;
             key-positions = <0 1>;
+            require-prior-idle-ms = <150>;   // 直前150ms以内に打鍵していたら発動しない（速打ち時の誤爆防止）
         };
 
         clipey {
             bindings = <&kp LC(SPACE)>;
             key-positions = <13 12>;
+            require-prior-idle-ms = <150>;   // 直前150ms以内に打鍵していたら発動しない（速打ち時の誤爆防止）
         };
 
         ctrl {
             bindings = <&kp LEFT_CONTROL>;
             key-positions = <11 10>;
+            require-prior-idle-ms = <150>;   // 直前150ms以内に打鍵していたら発動しない（速打ち時の誤爆防止）
         };
 
         layer6 {
             bindings = <&mo 6>;
             key-positions = <14 26>;
+            require-prior-idle-ms = <150>;   // 直前150ms以内に打鍵していたら発動しない（速打ち時の誤爆防止）
         };
     };
 
@@ -117,7 +115,7 @@
             bindings = <&mo_exit_mouse>, <&to_layer_0>;
 
             #binding-cells = <2>;
-            flavor = "balanced";
+            flavor = "tap-preferred";   // 通常時の &lt と同じ（200ms押し続けたら長押し）
             tapping-term-ms = <200>;
         };
 
@@ -220,7 +218,7 @@
 &to_layer_0 Q  &to_layer_0 W  &to_layer_0 E  &to_layer_0 R      &to_layer_0 T                                         &to_layer_0 Y      &to_layer_0 U  &lt_to_layer_0 5 I  &to_layer_0 O       &to_layer_0 P
 &to_layer_0 A  &to_layer_0 S  &to_layer_0 D  &to_layer_0 F      &to_layer_0 G      &trans      &trans                 &to_layer_0 H      &mkp MB1       &to_layer_0 K       &mkp MB2            &lt_to_layer_0 5 MINUS
 &to_layer_0 Z  &to_layer_0 X  &to_layer_0 C  &to_layer_0 V      &to_layer_0 B      &trans      &trans                 &to_layer_0 N      &to_layer_0 M  &to_layer_0 COMMA   &to_layer_0 PERIOD  &to_layer_0 SLASH
-&trans         &trans         &trans         &lt_exit_mouse 3 TAB  &lt_exit_mouse 2 SPACE  &trans      &to_layer_0 BACKSPACE  &to_layer_0 ENTER                                                         &trans
+&trans         &trans         &trans         &lt_exit_mouse 3 TAB  &lt_exit_mouse 2 SPACE  &trans      &to_layer_0 BACKSPACE  &lt_exit_mouse 1 ENTER                                                        &trans
             >;
         };
 
