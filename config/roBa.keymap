@@ -58,26 +58,6 @@
             key-positions = <22 23>;
         };
 
-        layer3l {
-            bindings = <&mo 3>;
-            key-positions = <25 24>;
-        };
-
-        layer3r {
-            bindings = <&mo 3>;
-            key-positions = <30 31>;
-        };
-
-        layer2l {
-            bindings = <&mo 2>;
-            key-positions = <12 13>;
-        };
-
-        layer2r {
-            bindings = <&mo 2>;
-            key-positions = <18 19>;
-        };
-
         layer6 {
             bindings = <&mo 6>;
             key-positions = <0 1 2>;
@@ -162,10 +142,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R      &kp T                                  &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A             &kp S         &kp D         &kp F      &kp G      &none      &kp TAB          &kp H        &kp J  &kp K      &kp L    &kp MINUS
-&kp Z             &kp X         &kp C         &kp V      &kp B      &none      &mt GLOBE LANG1  &kp N        &kp M  &kp COMMA  &kp DOT  &kp RIGHT_SHIFT
-&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &kp LANG2  &kp SPACE  &none      &kp BACKSPACE    &lt 1 ENTER                             &kp SLASH
+&kp Q             &kp W         &kp E         &kp R        &kp T                                    &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&kp A             &kp S         &kp D         &kp F        &kp G        &none      &kp TAB          &kp H        &kp J  &kp K      &kp L    &kp MINUS
+&kp Z             &kp X         &kp C         &kp V        &kp B        &none      &mt GLOBE LANG1  &kp N        &kp M  &kp COMMA  &kp DOT  &kp RIGHT_SHIFT
+&kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &lt 3 LANG2  &lt 2 SPACE  &none      &kp BACKSPACE    &lt 1 ENTER                             &kp SLASH
             >;
 
             sensor-bindings = <&enc_scroll>;
