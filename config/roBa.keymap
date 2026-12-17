@@ -137,10 +137,10 @@
 
         default_layer {
             bindings = <
-&kp Q      &kp W         &kp E               &kp R      &kp T                                        &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A      &kp S         &kp D               &kp F      &kp G        &none      &mt RIGHT_GUI LANG1  &kp H        &kp J  &kp K      &kp L    &kp MINUS
-&kp Z      &kp X         &kp C               &kp V      &kp B        &none      &kp GLOBE            &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LSHFT  &kp LEFT_ALT  &mt LEFT_GUI LANG2  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE        &lt 1 ENTER                             &kp RSHIFT
+&kp Q      &kp W             &kp E               &kp R      &kp T                                        &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&kp A      &kp S             &kp D               &kp F      &kp G        &none      &mt RIGHT_GUI LANG1  &kp H        &kp J  &kp K      &kp L    &kp MINUS
+&kp Z      &kp X             &kp C               &kp V      &kp B        &none      &kp GLOBE            &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
+&kp LSHFT  &kp LEFT_CONTROL  &mt LEFT_ALT LANG2  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE        &lt 1 ENTER                             &kp RSHIFT
             >;
 
             sensor-bindings = <&enc_scroll>;
