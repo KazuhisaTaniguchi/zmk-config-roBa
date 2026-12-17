@@ -60,12 +60,12 @@
 
         layer3l {
             bindings = <&mo 3>;
-            key-positions = <26 25>;
+            key-positions = <25 24>;
         };
 
         layer3r {
             bindings = <&mo 3>;
-            key-positions = <29 30>;
+            key-positions = <30 31>;
         };
 
         layer2l {
