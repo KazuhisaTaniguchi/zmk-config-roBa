@@ -210,7 +210,7 @@
 &trans            &trans              &trans          &trans               &trans         &trans      &trans  &trans                                                        &trans
             >;
 
-            sensor-bindings = <&enc_scroll>;
+            sensor-bindings = <&enc_hscroll>;
         };
 
         MOUSE {
