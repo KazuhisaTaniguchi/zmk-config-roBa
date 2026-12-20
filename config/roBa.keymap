@@ -171,7 +171,7 @@
 &kp Q               &kp W         &kp E         &kp R      &kp T                                        &kp Y        &kp U  &lt 5 I    &kp O    &kp P
 &mt LEFT_CONTROL A  &kp S         &kp D         &kp F      &kp G        &none      &mt RIGHT_GUI LANG2  &kp H        &kp J  &kp K      &kp L    &lt 5 MINUS
 &kp Z               &kp X         &kp C         &kp V      &lt 6 B      &none      &kp GLOBE            &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LSHFT           &kp LEFT_ALT  &kp LEFT_GUI  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE        &lt 1 ENTER                             &kp RG(RS(N5))
+&kp LSHFT           &kp LEFT_ALT  &kp LEFT_GUI  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE        &lt 1 ENTER                             &kp RG(RS(NUMBER_4))
             >;
 
             sensor-bindings = <&enc_scroll>;
