@@ -168,10 +168,10 @@
 
         default_layer {
             bindings = <
-&kp Q               &kp W         &kp E         &kp R      &kp T                                        &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&mt LEFT_CONTROL A  &kp S         &kp D         &kp F      &kp G        &none      &mt RIGHT_GUI LANG2  &kp H        &kp J  &kp K      &kp L    &lt 5 MINUS
-&kp Z               &kp X         &kp C         &kp V      &lt 6 B      &none      &kp GLOBE            &kp N        &kp M  &kp COMMA  &kp DOT  &kp SLASH
-&kp LSHFT           &kp LEFT_ALT  &kp LEFT_GUI  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE        &lt 1 ENTER                             &kp RG(RS(NUMBER_4))
+&kp Q               &kp W         &kp E         &kp R      &kp T                                          &kp Y        &kp U  &lt 5 I                  &kp O    &kp P
+&mt LEFT_CONTROL A  &kp S         &kp D         &kp F      &kp G        &none      &kp GLOBE              &kp H        &kp J  &kp K                    &kp L    &lt 5 MINUS
+&kp Z               &kp X         &kp C         &kp V      &lt 6 B      &none      &mt RIGHT_COMMAND TAB  &kp N        &kp M  &mt RIGHT_COMMAND COMMA  &kp DOT  &kp SLASH
+&kp LSHFT           &kp LEFT_ALT  &kp LEFT_GUI  &lt 3 TAB  &lt 2 SPACE  &none      &kp BACKSPACE          &lt 1 ENTER                                           &kp RG(RS(NUMBER_4))
             >;
 
             sensor-bindings = <&enc_scroll>;
@@ -181,7 +181,7 @@
             bindings = <
 &trans     &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS                         &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BACKSLASH  &kp PIPE           &kp TAB
 &kp TILDE  &kp DOLLAR       &kp PERCENT   &kp CARET             &trans                 &trans      &kp LANG1  &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp SEMICOLON  &kp SQT            &kp EQUAL
-&kp GRAVE  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans                 &trans      &trans     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON      &kp DOUBLE_QUOTES  &kp AT
+&kp GRAVE  &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &trans                 &trans      &kp LANG2  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp COLON      &kp DOUBLE_QUOTES  &kp AT
 &trans     &trans           &trans        &trans                &trans                 &trans      &trans     &trans                                                                         &trans
             >;
 
